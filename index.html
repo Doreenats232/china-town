@@ -3,229 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>China town · Shop everything</title>
+<title>China Town Uganda · Super store in Kampala</title>
+<meta name="description" content="China Town super store in Kampala: branches at Lugogo, Akamwesi (Kyebando) and Freedom City (Entebbe Road). Directions, phone numbers and what we sell.">
 <meta name="theme-color" content="#c8242b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23c8242b'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white'%3E福%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f6f4;--card:#fff;--ink:#1b1b1d;--mute:#6b6b72;--red:#c8242b;--red2:#a21b21;--line:#e4e4e0;--shadow:0 8px 24px rgba(30,20,20,.08)}
-[data-theme=dark]{--bg:#141416;--card:#1e1e22;--ink:#f1f1f3;--mute:#9a9aa3;--red:#ef4a50;--red2:#d63b41;--line:#2d2d33;--shadow:0 8px 24px rgba(0,0,0,.4)}
+:root{--bg:#f6f6f4;--card:#fff;--ink:#1b1b1d;--mute:#64646c;--red:#c8242b;--red2:#a21b21;--line:#e4e4e0;--shadow:0 8px 24px rgba(30,20,20,.08)}
+[data-theme=dark]{--bg:#141416;--card:#1e1e22;--ink:#f1f1f3;--mute:#a0a0a9;--red:#ef4a50;--red2:#d63b41;--line:#2d2d33;--shadow:0 8px 24px rgba(0,0,0,.4)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font-family:Figtree,system-ui,sans-serif;background:var(--bg);color:var(--ink);transition:background .4s,color .4s;line-height:1.5}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;transition:background .4s,color .4s}
 h1,h2,h3,.brand{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
 button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+a{color:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px 4vw;transition:background .4s}
-.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:10px 4vw}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.25rem;text-decoration:none}
 .brand svg{width:34px;height:34px}
-.search{flex:1;max-width:520px;margin-inline:auto;display:flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:0 14px}
-.search input{flex:1;border:0;background:none;color:inherit;font:inherit;padding:10px 4px;outline:0;min-width:0}
-.icon{position:relative;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:1.15rem;background:var(--bg);border:1px solid var(--line);transition:transform .2s}
-.icon:hover{transform:scale(1.08)}
-.badge{position:absolute;top:-4px;right:-4px;background:var(--red);color:#fff;font-size:.7rem;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
-.badge.bump{animation:bump .4s}
-@keyframes bump{50%{transform:scale(1.5)}}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:2rem;padding:5vw 4vw 3vw;max-width:1200px;margin:auto}
-.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.02;font-weight:800}
-.hero p{color:var(--mute);margin:1rem 0 1.6rem;max-width:44ch}
+nav{display:flex;gap:18px;margin-left:auto;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--red)}
+.icon{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line)}
 .btn{background:var(--red);color:#fff;padding:12px 22px;border-radius:999px;font-weight:600;display:inline-block;text-decoration:none;transition:background .2s,transform .2s}
 .btn:hover{background:var(--red2);transform:translateY(-2px)}
-.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line);margin-left:8px}
-.maze{width:min(100%,340px);margin:auto;display:block;filter:drop-shadow(0 20px 30px rgba(200,36,43,.25))}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;max-width:1200px;margin:auto;padding:6vw 4vw 3vw}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.2rem);line-height:1.02;font-weight:800}
+.hero p{color:var(--mute);margin:1.1rem 0 1.6rem;max-width:46ch;font-size:1.05rem}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.maze{width:min(100%,330px);margin:auto;display:block;filter:drop-shadow(0 20px 30px rgba(200,36,43,.25))}
 .maze path{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:square;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease forwards}
 .maze path:nth-child(2){animation-delay:.5s}.maze path:nth-child(3){animation-delay:1s}
 @keyframes draw{to{stroke-dashoffset:0}}
-.strip{display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;padding:14px 4vw;background:var(--red);color:#fff;font-weight:500;font-size:.92rem}
-.wrap{max-width:1200px;margin:auto;padding:2.5rem 4vw}
-.wrap h2{font-size:1.7rem;margin-bottom:1rem}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:1rem}
-.chip{white-space:nowrap;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);transition:.2s}
-.chip.on,.chip:hover{background:var(--red);color:#fff;border-color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
-.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .25s}
-.card:hover{transform:translateY(-5px)}
-.pic{aspect-ratio:1;display:grid;place-items:center;font-size:4.6rem;position:relative}
-.pic .tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:.72rem;padding:2px 8px;border-radius:6px;font-weight:600}
-.info{padding:12px 14px 14px}
-.info h3{font-size:1rem;font-weight:700}
-.price{font-weight:700;color:var(--red);margin:4px 0 10px}
-.price s{color:var(--mute);font-weight:400;font-size:.85rem;margin-left:6px}
-.add{width:100%;padding:9px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-weight:600;transition:.2s}
-.add:hover{background:var(--red);color:#fff;border-color:var(--red)}
-.empty{color:var(--mute);padding:2rem 0}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--card);z-index:40;transform:translateX(105%);transition:transform .35s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.25)}
-.drawer.open{transform:none}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
-.db{flex:1;overflow:auto;padding:14px 18px}
-.line{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
-.line .e{font-size:1.8rem}.line div{flex:1;font-size:.92rem}
-.q button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
-.df{padding:16px 18px;border-top:1px solid var(--line)}
-.df input,.df select,.adm input,.adm select{width:100%;padding:10px;margin:4px 0;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit}
-.total{display:flex;justify-content:space-between;font-weight:700;margin:8px 0}
-.veil{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;opacity:0;pointer-events:none;transition:.3s}
-.veil.on{opacity:1;pointer-events:auto}
-.toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;opacity:0;transition:.3s;z-index:60}
-.toast.on{opacity:1;transform:translate(-50%,0)}
-.chat{position:fixed;bottom:18px;right:18px;z-index:25}
-.chat .fab{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;font-size:1.5rem;box-shadow:var(--shadow)}
-.cbox{position:absolute;bottom:68px;right:0;width:min(330px,86vw);height:400px;background:var(--card);border-radius:16px;box-shadow:var(--shadow);display:none;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
-.cbox.on{display:flex}
-.cbox header{position:static;background:var(--red);color:#fff;padding:12px 14px;font-weight:700;border:0}
-.msgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
-.m{max-width:85%;padding:8px 12px;border-radius:14px;font-size:.9rem;background:var(--bg)}
-.m.me{align-self:flex-end;background:var(--red);color:#fff}
-.cin{display:flex;border-top:1px solid var(--line)}.cin input{flex:1;border:0;padding:12px;background:none;color:inherit;font:inherit;outline:0}
-footer{text-align:center;color:var(--mute);padding:2rem 4vw 5rem;font-size:.9rem}
-.adm{background:var(--card);border-radius:16px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}
-.ord{border-bottom:1px solid var(--line);padding:10px 0;font-size:.92rem}
-.hide{display:none!important}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.maze{width:200px;order:-1}.search{display:none}.search.show{display:flex}}
+.strip{display:flex;gap:1.6rem;flex-wrap:wrap;justify-content:center;padding:14px 4vw;background:var(--red);color:#fff;font-weight:500;font-size:.92rem}
+section{max-width:1200px;margin:auto;padding:3.2rem 4vw}
+section h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:.4rem}
+.sub{color:var(--mute);margin-bottom:1.6rem;max-width:60ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;transition:.2s}
+.tab[aria-selected=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.branch{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+.panel{background:var(--card);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.5rem;margin-bottom:.2rem}
+.pill{display:inline-block;font-size:.78rem;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute);margin-bottom:.8rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:1rem 0 1.3rem;font-size:.95rem}
+dt{color:var(--mute)}dd{font-weight:500}
+iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:18px;box-shadow:var(--shadow);background:var(--card)}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.item{border-radius:16px;overflow:hidden;background:var(--card);box-shadow:var(--shadow);transition:transform .25s}
+.item:hover{transform:translateY(-4px)}
+.item .pic{aspect-ratio:1.15;display:grid;place-items:center;font-size:3.6rem}
+.item b{display:block;padding:10px 14px 2px}.item span{display:block;padding:0 14px 14px;color:var(--mute);font-size:.88rem}
+.note{font-size:.85rem;color:var(--mute);margin-top:1rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.steps div{background:var(--card);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.steps h3{font-size:1.1rem;margin-bottom:4px}.steps p{color:var(--mute);font-size:.93rem}
+footer{border-top:1px solid var(--line);padding:2rem 4vw 3rem;text-align:center;color:var(--mute);font-size:.9rem}
+footer a{color:var(--red)}
+@media(max-width:820px){.hero,.branch{grid-template-columns:1fr}.maze{width:190px;order:-1}nav a:not(.keep){display:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <a class="brand" href="#">
-    <svg viewBox="0 0 100 100" fill="none" stroke="#c8242b" stroke-width="7"><path d="M50 5 92 47 78 61M50 95 8 53 22 39"/><path d="M50 28 72 50 50 72 28 50Z"/></svg>
-    China town
-  </a>
-  <label class="search"><input id="q" placeholder="Search phones, shoes, home…" aria-label="Search products"></label>
-  <button class="icon" id="theme" title="Change theme" aria-label="Change theme">🌙</button>
-  <button class="icon" id="cartBtn" aria-label="Open cart">🛒<span class="badge" id="cnt">0</span></button>
+  <a class="brand" href="#top"><svg viewBox="0 0 100 100" fill="none" stroke="#c8242b" stroke-width="7" aria-hidden="true"><path d="M50 5 92 47 78 61M50 95 8 53 22 39"/><path d="M50 28 72 50 50 72 28 50Z"/></svg>China town</a>
+  <nav><a href="#branches">Branches</a><a href="#items">What we sell</a><a href="#visit">Visit us</a><a class="keep" href="shop.html">Online shop (demo)</a></nav>
+  <button class="icon" id="theme" aria-label="Change theme">🌙</button>
 </header>
 
-<div id="shop">
-<section class="hero">
+<div id="top" class="hero">
   <div>
-    <h1>Everything you need, one street.</h1>
-    <p>Phones, fashion, home and beauty from trusted sellers. Order in two minutes and pay on delivery or by mobile money.</p>
-    <a class="btn" href="#products">Start shopping</a><a class="btn ghost" id="wa" href="#">Chat on WhatsApp</a>
+    <h1>One roof for the whole household.</h1>
+    <p>China Town is a super store in Kampala with branches at Lugogo, Akamwesi and Freedom City. Find your nearest store, get directions and call ahead.</p>
+    <div class="row"><a class="btn" href="#branches">Find a branch</a><a class="btn ghost" href="tel:+256759878110">Call 0759 878 110</a></div>
   </div>
-  <svg class="maze" viewBox="0 0 100 100" pathLength="1" aria-label="China town logo">
+  <svg class="maze" viewBox="0 0 100 100" aria-label="China town logo">
     <path pathLength="1" d="M50 4 96 50 80 66M50 96 4 50 20 34"/>
     <path pathLength="1" d="M50 24 76 50 50 76 24 50 36 38M62 38 50 26 38 38"/>
     <path pathLength="1" d="M50 42 58 50 50 58 42 50Z"/>
   </svg>
-</section>
-<div class="strip"><span>🚚 Delivery in Kampala</span><span>💵 Pay on delivery</span><span>📱 Mobile money</span><span>🔁 7-day returns</span></div>
-<main class="wrap" id="products">
-  <h2>Shop by category</h2>
-  <div class="chips" id="chips"></div>
-  <div class="grid" id="grid"></div>
-</main>
 </div>
+<div class="strip"><span>3 branches in Kampala</span><span>Electronics</span><span>Household</span><span>Fashion</span><span>Groceries</span></div>
 
-<section class="wrap hide" id="admin">
-  <h2>Admin panel</h2>
-  <div class="adm" id="login"><b>Enter PIN</b><input id="pin" type="password" placeholder="PIN"><button class="btn" id="go">Unlock</button></div>
-  <div id="panel" class="hide">
-    <div class="adm"><b>Phone alerts</b><p style="color:var(--mute);font-size:.9rem;margin:6px 0">Install the free <b>ntfy</b> app, subscribe to topic <code id="topic"></code>. Every new order pops up on your phone.</p><button class="btn" id="test">Send test alert</button></div>
-    <div class="adm"><b>Orders on this device</b><div id="orders"></div></div>
-    <div class="adm"><b>Add product</b>
-      <input id="pn" placeholder="Name"><input id="pp" type="number" placeholder="Price (UGX)">
-      <select id="pc"></select><input id="pe" placeholder="Emoji picture e.g. 🎧"><button class="btn" id="pa">Add product</button></div>
-    <div class="adm"><b>Products</b><div id="plist"></div></div>
+<section id="branches">
+  <h2>Our branches</h2>
+  <p class="sub">Pick a branch to see where it is, how to reach it and how to contact it.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="branch"><div class="panel" id="info"></div><iframe id="map" title="Map of the selected branch" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <p class="note">Opening hours come from the stores' Google listings and can change on public holidays. Call the branch to confirm before a long trip.</p>
+</section>
+
+<section id="items">
+  <h2>What you will find</h2>
+  <p class="sub">Everyday goods at one address. Stock and prices differ by branch and change often, so ask in store or call.</p>
+  <div class="items" id="grid"></div>
+  <p class="note">Pictures are illustrations of product categories, not live stock.</p>
+</section>
+
+<section id="visit">
+  <h2>Before you visit</h2>
+  <div class="steps">
+    <div><h3>Check the branch</h3><p>Each branch sits inside a mall. Use the Directions button to open Google Maps from where you are.</p></div>
+    <div><h3>Go at a quiet time</h3><p>The stores get busy, especially at weekends. Weekday mornings are usually calmer.</p></div>
+    <div><h3>Call if unsure</h3><p>Ask the branch whether an item is in stock before you travel.</p></div>
+    <div><h3>Coming soon</h3><p>A fourth store in Kabalagala, Makindye Division has been reported. Opening details are not confirmed yet.</p></div>
   </div>
-  <a href="#" class="btn ghost" style="margin:0">Back to shop</a>
 </section>
 
-<div class="veil" id="veil"></div>
-<aside class="drawer" id="drawer" aria-label="Cart">
-  <div class="dh"><h3>Your cart</h3><button class="icon" id="close" aria-label="Close cart">✕</button></div>
-  <div class="db" id="lines"></div>
-  <form class="df" id="form">
-    <div class="total"><span>Total</span><span id="tot">UGX 0</span></div>
-    <input name="n" placeholder="Full name" required><input name="p" type="tel" placeholder="Phone number" required>
-    <input name="a" placeholder="Delivery address" required>
-    <select name="m"><option>Pay on delivery</option><option>MTN Mobile Money</option><option>Airtel Money</option></select>
-    <button class="btn" style="width:100%;margin-top:8px">Place order</button>
-  </form>
-</aside>
-
-<div class="chat">
-  <div class="cbox" id="cbox"><header>Town AI assistant</header><div class="msgs" id="msgs"></div>
-    <form class="cin" id="cform"><input id="ci" placeholder="Ask about products…" aria-label="Message"><button class="icon" style="border:0">➤</button></form></div>
-  <button class="fab" id="fab" aria-label="Chat with Town AI">💬</button>
-</div>
-<div class="toast" id="toast"></div>
-<footer>© China town · Call or WhatsApp 0759878110 · Sample products for demo</footer>
+<footer>
+  <p>© China town Uganda · Call <a href="tel:+256759878110">0759 878 110</a></p>
+  <p style="margin-top:6px"><a href="shop.html">Try the online shop demo</a></p>
+</footer>
 
 <script>
-const PHONE='0759878110', WA='256759878110', NTFY='chinatown-ug-orders-x7k2', PIN='2026';
-const $=s=>document.querySelector(s), fmt=n=>'UGX '+Number(n).toLocaleString();
-const CATS=['All','Phones','Fashion','Home','Beauty','Electronics'];
-const SEED=[
-['Smartphone X12',680000,'Phones','📱',820000],['Wireless earbuds',65000,'Electronics','🎧',90000],['Smart watch',120000,'Electronics','⌚',160000],
-['Running sneakers',95000,'Fashion','👟',130000],['Leather handbag',85000,'Fashion','👜',110000],['Summer dress',45000,'Fashion','👗'],
-['Rice cooker 1.8L',110000,'Home','🍚',140000],['Table lamp',38000,'Home','💡'],['Cotton bedsheet set',70000,'Home','🛏️',95000],
-['Face cream glow',28000,'Beauty','🧴'],['Lipstick set',32000,'Beauty','💄',45000],['Hair dryer pro',58000,'Beauty','💇'],
-['Bluetooth speaker',75000,'Electronics','🔊',99000],['Laptop 15"',1850000,'Electronics','💻',2200000],['Sunglasses',30000,'Fashion','🕶️'],['Power bank 20k',55000,'Phones','🔋',70000]
-].map((a,i)=>({id:i+1,name:a[0],price:a[1],cat:a[2],e:a[3],old:a[4]||0}));
-const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch{return d}}, sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-let products=ld('ct_products',SEED), cart=ld('ct_cart',[]), cat='All', term='';
-const hue=id=>(id*47)%360;
-function toast(t){const x=$('#toast');x.textContent=t;x.classList.add('on');setTimeout(()=>x.classList.remove('on'),2600)}
-function render(){
-  $('#chips').innerHTML=CATS.map(c=>`<button class="chip ${c==cat?'on':''}" data-c="${c}">${c}</button>`).join('');
-  const l=products.filter(p=>(cat=='All'||p.cat==cat)&&p.name.toLowerCase().includes(term));
-  $('#grid').innerHTML=l.length?l.map(p=>`<article class="card"><div class="pic" style="background:linear-gradient(135deg,hsl(${hue(p.id)} 80% 88%),hsl(${hue(p.id)+40} 80% 78%))">${p.old?`<span class="tag">-${Math.round(100-p.price/p.old*100)}%</span>`:''}${p.e}</div><div class="info"><h3>${p.name}</h3><div class="price">${fmt(p.price)}${p.old?`<s>${fmt(p.old)}</s>`:''}</div><button class="add" data-a="${p.id}">Add to cart</button></div></article>`).join(''):'<p class="empty">No products match. Try another word or category.</p>';
+const B=[
+{k:'lug',n:'Lugogo',t:'China Town Store, Lugogo Mall',loc:'Lugogo Mall, Lugogo By-Pass, Nakawa, Kampala',tel:'0759 878 110',tel2:'+256 414 576 295',close:'9:00 pm',q:'China Town Store Lugogo Mall Kampala',note:'Opened in 2024 in the former Game store space.'},
+{k:'aka',n:'Akamwesi',t:'China Town, Akamwesi Shopping Mall',loc:'Akamwesi Mall, Kyebando, Gayaza Road, Kampala',tel:'Call the main line 0759 878 110',close:'9:00 pm',q:'China Town Akamwesi Shopping Mall Kyebando Kampala',note:'Opened in April 2025 on the Kampala–Gayaza Road.'},
+{k:'fre',n:'Freedom City',t:'China Town, Freedom City Mall',loc:'Freedom City Mall, Entebbe Road, Kampala',tel:'041 4341168',close:'10:00 pm',q:'China Town Freedom City Mall Entebbe Road Kampala',note:'Along Entebbe Road, on the way to Entebbe.'}
+];
+const I=[['🏠','Household','Kitchen, cleaning and home basics','#fde3e0'],['📺','Electronics','TVs, audio and small appliances','#dfe9fb'],['🛋️','Furniture','Home and office furniture','#f5e6d3'],['👕','Fashion','Clothing, shoes and bags','#f3dcf3'],['🛒','Groceries','Food and daily needs','#dcf2dc'],['🧸','Kids and toys','Toys and school items','#fff1c9']];
+const $=s=>document.querySelector(s);
+function show(i){
+  const b=B[i];
+  document.querySelectorAll('.tab').forEach((t,j)=>t.setAttribute('aria-selected',j==i));
+  const num=b.tel.replace(/[^\d]/g,'');
+  $('#info').innerHTML=`<span class="pill">${b.n}</span><h3>${b.t}</h3><p style="color:var(--mute)">${b.note}</p>
+  <dl><dt>Address</dt><dd>${b.loc}</dd><dt>Phone</dt><dd>${b.tel}${b.tel2?'<br>Office: '+b.tel2:''}</dd><dt>Closes</dt><dd>${b.close} (per Google listing)</dd></dl>
+  <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.q)}">Get directions</a>
+  ${/^[\d ]+$/.test(b.tel)?`<a class="btn ghost" href="tel:+256${num.replace(/^0/,'')}">Call branch</a>`:''}</div>`;
+  $('#map').src='https://www.google.com/maps?q='+encodeURIComponent(b.q)+'&output=embed';
 }
-function drawCart(){
-  const n=cart.reduce((s,c)=>s+c.q,0), t=cart.reduce((s,c)=>s+c.q*c.price,0);
-  $('#cnt').textContent=n;$('#tot').textContent=fmt(t);
-  $('#lines').innerHTML=cart.length?cart.map(c=>`<div class="line"><span class="e">${c.e}</span><div>${c.name}<br><b>${fmt(c.price)}</b></div><span class="q"><button data-q="${c.id}:-1">−</button> ${c.q} <button data-q="${c.id}:1">+</button></span></div>`).join(''):'<p class="empty">Your cart is empty. Add something you like.</p>';
-  $('#form').classList.toggle('hide',!cart.length);sv('ct_cart',cart);
-}
-const open=o=>{$('#drawer').classList.toggle('open',o);$('#veil').classList.toggle('on',o)};
-document.addEventListener('click',e=>{
-  const t=e.target;
-  if(t.dataset.c){cat=t.dataset.c;render()}
-  if(t.dataset.a){const p=products.find(x=>x.id==t.dataset.a),c=cart.find(x=>x.id==p.id);c?c.q++:cart.push({...p,q:1});drawCart();$('#cnt').classList.remove('bump');void $('#cnt').offsetWidth;$('#cnt').classList.add('bump');toast(p.name+' added to cart')}
-  if(t.dataset.q){const[i,d]=t.dataset.q.split(':'),c=cart.find(x=>x.id==i);c.q+=+d;if(c.q<1)cart=cart.filter(x=>x!=c);drawCart()}
-  if(t.dataset.st){const o=ld('ct_orders',[]);o[t.dataset.st].done=!o[t.dataset.st].done;sv('ct_orders',o);adminDraw()}
-  if(t.dataset.del){products=products.filter(p=>p.id!=t.dataset.del);sv('ct_products',products);adminDraw();render()}
-});
-$('#q').oninput=e=>{term=e.target.value.toLowerCase();render()};
-$('#cartBtn').onclick=()=>open(1);$('#close').onclick=$('#veil').onclick=()=>open(0);
-$('#wa').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hello China town, I need help with an order')}`;
-// theme
-const th=localStorage.getItem('ct_theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
-function setTheme(x){document.documentElement.dataset.theme=x;$('#theme').textContent=x=='dark'?'☀️':'🌙';try{localStorage.setItem('ct_theme',x)}catch{}}
-setTheme(th);$('#theme').onclick=()=>setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark');
-// order + phone alert
-$('#form').onsubmit=async e=>{
-  e.preventDefault();const f=new FormData(e.target),t=cart.reduce((s,c)=>s+c.q*c.price,0);
-  const o={id:'CT'+Date.now().toString().slice(-6),name:f.get('n'),phone:f.get('p'),addr:f.get('a'),pay:f.get('m'),items:cart.map(c=>`${c.q}x ${c.name}`),total:t,time:new Date().toLocaleString(),done:false};
-  const all=ld('ct_orders',[]);all.unshift(o);sv('ct_orders',all);
-  const msg=`${o.name} (${o.phone})\n${o.items.join(', ')}\nTotal ${fmt(t)} · ${o.pay}\n${o.addr}`;
-  try{await fetch('https://ntfy.sh/'+NTFY,{method:'POST',body:msg,headers:{Title:'New order '+o.id,Priority:'high',Tags:'shopping_cart'}})}catch{}
-  cart=[];drawCart();open(0);e.target.reset();toast('Order '+o.id+' placed. We will call you shortly.');
-};
-// chat assistant (rule-based demo)
-const say=(t,me)=>{const d=document.createElement('div');d.className='m'+(me?' me':'');d.textContent=t;$('#msgs').append(d);$('#msgs').scrollTop=1e9};
-function reply(q){q=q.toLowerCase();
-  if(/deliver|ship/.test(q))return'We deliver across Kampala. Most orders arrive within 24 hours.';
-  if(/pay|momo|money/.test(q))return'You can pay on delivery, or with MTN or Airtel mobile money.';
-  if(/return|refund/.test(q))return'Returns are accepted within 7 days if the item is unused.';
-  if(/contact|call|phone|whatsapp/.test(q))return'Call or WhatsApp '+PHONE+'.';
-  const m=products.filter(p=>q.split(/\W+/).some(w=>w.length>2&&(p.name+p.cat).toLowerCase().includes(w))).slice(0,3);
-  return m.length?'I found: '+m.map(p=>p.name+' ('+fmt(p.price)+')').join(', ')+'. Tap Add to cart on the product.':'I could not find that. Try a category like Phones, Fashion or Home, or call '+PHONE+'.'}
-$('#fab').onclick=()=>{$('#cbox').classList.toggle('on');if(!$('#msgs').children.length)say('Hi! I am Town AI. Ask me about products, delivery or payment.')};
-$('#cform').onsubmit=e=>{e.preventDefault();const v=$('#ci').value.trim();if(!v)return;say(v,1);$('#ci').value='';setTimeout(()=>say(reply(v)),400)};
-// admin
-function adminDraw(){
-  const o=ld('ct_orders',[]);
-  $('#orders').innerHTML=o.length?o.map((x,i)=>`<div class="ord"><b>${x.id}</b> · ${x.time}<br>${x.name}, ${x.phone}<br>${x.items.join(', ')}<br>${fmt(x.total)} · ${x.pay}<br><button class="chip ${x.done?'on':''}" data-st="${i}">${x.done?'Delivered':'Mark delivered'}</button></div>`).join(''):'<p class="empty">No orders on this device yet.</p>';
-  $('#plist').innerHTML=products.map(p=>`<div class="line"><span class="e">${p.e}</span><div>${p.name} · ${fmt(p.price)}</div><button class="chip" data-del="${p.id}">Delete</button></div>`).join('');
-}
-$('#pc').innerHTML=CATS.slice(1).map(c=>`<option>${c}</option>`).join('');$('#topic').textContent=NTFY;
-$('#go').onclick=()=>{if($('#pin').value===PIN){$('#login').classList.add('hide');$('#panel').classList.remove('hide');adminDraw()}else toast('Wrong PIN. Try again.')};
-$('#pa').onclick=()=>{const n=$('#pn').value.trim(),p=+$('#pp').value;if(!n||!p)return toast('Add a name and price');products.push({id:Date.now(),name:n,price:p,cat:$('#pc').value,e:$('#pe').value||'📦',old:0});sv('ct_products',products);['#pn','#pp','#pe'].forEach(s=>$(s).value='');adminDraw();render();toast('Product added')};
-$('#test').onclick=()=>fetch('https://ntfy.sh/'+NTFY,{method:'POST',body:'Alerts are working.',headers:{Title:'China town test'}}).then(()=>toast('Test alert sent'),()=>toast('Could not send. Check internet.'));
-function route(){const a=location.hash=='#admin';$('#admin').classList.toggle('hide',!a);$('#shop').classList.toggle('hide',a)}
-addEventListener('hashchange',route);route();render();drawCart();
+$('#tabs').innerHTML=B.map((b,i)=>`<button class="tab" role="tab" data-i="${i}">${b.n}</button>`).join('');
+$('#tabs').onclick=e=>{if(e.target.dataset.i)show(+e.target.dataset.i)};
+$('#grid').innerHTML=I.map(x=>`<div class="item"><div class="pic" style="background:${x[3]}">${x[0]}</div><b>${x[1]}</b><span>${x[2]}</span></div>`).join('');
+const set=x=>{document.documentElement.dataset.theme=x;$('#theme').textContent=x=='dark'?'☀️':'🌙';try{localStorage.setItem('ct_theme',x)}catch{}};
+set((()=>{try{return localStorage.getItem('ct_theme')}catch{}})()||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+$('#theme').onclick=()=>set(document.documentElement.dataset.theme=='dark'?'light':'dark');
+show(0);
 </script>
 </body>
 </html>
