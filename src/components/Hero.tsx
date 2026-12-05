@@ -1,4 +1,5 @@
 import { ArrowRight, BadgeCheck, MapPin, MessageCircle, ShieldCheck, Tag } from "lucide-react";
+import { LogoMark } from "./Logo";
 import { BRAND, BRANCHES, SHOW_SHOP, waHref } from "../config";
 
 export function Hero() {
@@ -12,6 +13,7 @@ export function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 pb-20 pt-12 sm:px-6 md:grid-cols-12 md:pb-28 md:pt-20 lg:px-8">
         <div className="reveal md:col-span-7">
+          <LogoMark animate className="mb-6 h-24 w-24 text-white drop-shadow-[0_12px_24px_rgba(0,0,0,0.35)] sm:h-28 sm:w-28" />
           <span className="inline-flex items-center gap-2 rounded-full bg-white/12 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] ring-1 ring-white/25">
             <BadgeCheck className="h-3.5 w-3.5" aria-hidden="true" />
             {openCount} open branches · {soonCount} opening soon

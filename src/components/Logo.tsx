@@ -1,5 +1,16 @@
 import { BRAND } from "../config";
 
+/** The China Town maze-diamond mark. animate = draws itself once. */
+export function LogoMark({ className = "", animate = false, color = "currentColor" }: { className?: string; animate?: boolean; color?: string }) {
+  return (
+    <svg viewBox="0 0 100 100" className={`${animate ? "logo-draw" : ""} ${className}`} fill="none" stroke={color} strokeWidth={animate ? 5 : 8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M50 5 92 47 78 61" />
+      <path d="M50 95 8 53 22 39" />
+      <path d="M50 28 72 50 50 72 28 50Z" />
+    </svg>
+  );
+}
+
 /** China Town wordmark with a red badge. Use tone="light" on dark backgrounds. */
 export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   const text = tone === "light" ? "text-white" : "text-ink";
@@ -7,7 +18,7 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
     <span className="inline-flex items-center gap-2.5">
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-800 shadow-[0_6px_16px_-6px_rgb(200_16_46/0.8)] ring-1 ring-white/25">
-        <span className="font-display text-[15px] font-black leading-none tracking-tight text-white">CT</span>
+        <LogoMark className="h-6 w-6 text-white" />
       </span>
       <span className="leading-none">
         <span className={`block font-display text-[1.2rem] font-extrabold tracking-tight ${text}`}>{BRAND.name}</span>

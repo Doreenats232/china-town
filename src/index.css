@@ -55,7 +55,19 @@
   animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
+.logo-draw path {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  animation: draw 2.4s 0.2s ease forwards;
+}
+.logo-draw path:nth-child(2) { animation-delay: 0.8s; }
+.logo-draw path:nth-child(3) { animation-delay: 1.4s; }
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .logo-draw path { animation: none; stroke-dashoffset: 0; }
   html {
     scroll-behavior: auto;
   }
