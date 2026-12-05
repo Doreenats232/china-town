@@ -55,19 +55,33 @@
   animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
-.logo-draw path {
+.logo-draw .base {
   stroke-dasharray: 420;
   stroke-dashoffset: 420;
-  animation: draw 2.4s 0.2s ease forwards;
+  animation: draw 2.2s 0.2s ease forwards;
 }
-.logo-draw path:nth-child(2) { animation-delay: 0.8s; }
-.logo-draw path:nth-child(3) { animation-delay: 1.4s; }
+.logo-draw .base:nth-child(2) { animation-delay: 0.7s; }
+.logo-draw .base:nth-child(3) { animation-delay: 1.2s; }
+.logo-draw .chase {
+  stroke-dasharray: 14 36;
+  opacity: 0;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.9));
+}
+.logo-draw .chase-0 { animation: show 0.6s 2.4s forwards, run 3.4s 2.4s linear infinite; }
+.logo-draw .chase-1 { animation: show 0.6s 2.4s forwards, run 3.4s 2.4s linear infinite reverse; }
+.logo-draw .chase-2 { stroke-dasharray: 12 13; animation: show 0.6s 2.4s forwards, run 2.6s 2.4s linear infinite; }
 @keyframes draw {
   to { stroke-dashoffset: 0; }
 }
-
+@keyframes show {
+  to { opacity: 1; }
+}
+@keyframes run {
+  to { stroke-dashoffset: -100; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .logo-draw path { animation: none; stroke-dashoffset: 0; }
+  .logo-draw .base { animation: none; stroke-dashoffset: 0; }
+  .logo-draw .chase { animation: none; opacity: 0; }
   html {
     scroll-behavior: auto;
   }

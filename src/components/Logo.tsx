@@ -1,12 +1,18 @@
 import { BRAND } from "../config";
 
-/** The China Town maze-diamond mark. animate = draws itself once. */
+const MARK = ["M50 5 92 47 78 61", "M50 95 8 53 22 39", "M50 28 72 50 50 72 28 50Z"];
+
+/** The China Town maze-diamond mark. animate = draws itself, then light streaks chase along the lines. */
 export function LogoMark({ className = "", animate = false, color = "currentColor" }: { className?: string; animate?: boolean; color?: string }) {
   return (
-    <svg viewBox="0 0 100 100" className={`${animate ? "logo-draw" : ""} ${className}`} fill="none" stroke={color} strokeWidth={animate ? 5 : 8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M50 5 92 47 78 61" />
-      <path d="M50 95 8 53 22 39" />
-      <path d="M50 28 72 50 50 72 28 50Z" />
+    <svg viewBox="0 0 100 100" className={`${animate ? "logo-draw" : ""} ${className}`} fill="none" stroke={color} strokeWidth={animate ? 4 : 8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {MARK.map((d) => (
+        <path key={d} d={d} className="base" opacity={animate ? 0.4 : 1} />
+      ))}
+      {animate &&
+        MARK.map((d, i) => (
+          <path key={"c" + d} d={d} pathLength={100} className={`chase chase-${i}`} strokeWidth={5} />
+        ))}
     </svg>
   );
 }
